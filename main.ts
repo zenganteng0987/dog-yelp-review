@@ -1,8 +1,8 @@
-// A dog's one-line Yelp review of the mirror dog, written to the entry file.
+// A dog's one-line Yelp review of the automatic feeder, written to the entry file.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
-  "★☆☆☆☆ The Mirror Dog: copies every bark, guards my hallway, and smells like absolutely nobody — one star, and he still won't drop the stick in his mouth.";
+  "★★★★★ The feeder drops 12 kibbles at 6 AM sharp, no 'not now' and no bath first — finally, service that understands a dog.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry + "\n", "utf8");
